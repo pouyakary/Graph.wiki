@@ -2,6 +2,31 @@
 
 # API 
 
+## Environment
+
+### Graph
+
+#### Reset
+Removes all the dots and resets the whole environment
+```
+reset( ): void
+```
+
+### Notebook
+
+#### cls
+Cleans the notebook screen
+```
+cls( ): void
+```
+
+#### Say
+Prints what ever you want on the notebook screen
+```
+say( input: any ): void
+```
+
+
 ## Core API
 
 ### Dot
@@ -68,7 +93,8 @@ Disconnects two dots from each other.
 ```TypeScript
 disconnect( dot1: number | Dot, dot2: number | Dot ): boolean
 
-// you can use both dot id or dot object to disconnect each dot from each other assuming 1 and 2 are connected to each other.
+// you can use both dot id or dot object to disconnect each dot from
+// each other assuming 1 and 2 are connected to each other.
 var dot1 = getdot( 1 )
 disconnect( dot1, 2 )
 ```
