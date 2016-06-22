@@ -1,0 +1,1 @@
+Copyright 2016 by Kary Foundation, Inc. and all Graph app's developers. All rights reserved. 
