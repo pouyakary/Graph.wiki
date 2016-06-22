@@ -1,3 +1,3 @@
 ![graph-wiki-header-2x](https://cloud.githubusercontent.com/assets/2157285/16268041/e988b2f0-38a1-11e6-89a6-02c4f0474a2d.jpg)
 
-Welcome to the homepage of Graph Wiki. This is a technical wiki on the development of the Graph's Core and also a reference of [Graph's API](https://github.com/karyfoundation/graph/wiki/API) for Notebook and plugin programming tools. If you're looking for to start collaborating check out [this article](https://github.com/karyfoundation/graph/wiki/Getting-Started-on-Development)
+Welcome to the homepage of Graph Wiki. This is a technical wiki on the development of the Graph's Core and also a reference of [Graph's API](https://github.com/karyfoundation/graph/wiki/API) for Notebook and plugin programming tools. If you're looking for to start collaborating check out [this article](https://github.com/karyfoundation/graph/wiki/Getting-Started-on-Development).
