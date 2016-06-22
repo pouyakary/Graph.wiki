@@ -8,7 +8,7 @@
 
 #### Reset
 Removes all the dots and resets the whole environment
-```
+```TypeScript
 reset( ): void
 ```
 
@@ -16,13 +16,13 @@ reset( ): void
 
 #### cls
 Cleans the notebook screen
-```
+```TypeScript
 cls( ): void
 ```
 
 #### Say
 Prints what ever you want on the notebook screen
-```
+```TypeScript
 say( input: any ): void
 ```
 
