@@ -1,3 +1,5 @@
+![min-header](https://cloud.githubusercontent.com/assets/2157285/16268271/f9205b04-38a2-11e6-805b-6d24efba06bc.jpg)
+
 # Welcome
 
 Welcome to the developer community of Graph. We always you're welcome to contribute to our projects. We have had some really interesting progress thanks to our open-source model and we welcome anyone!
@@ -28,4 +30,3 @@ We prefer to keep the developer team close hence if you wanna take a part please
 Our coding styles follows the **[General Kary Foundation's Coding Style](https://github.com/karyfoundation/comment/wiki)**. Before you start changing any codes please make sure you are familiar with KFCS. We cannot accept codes not following our coding style.
 
 Also keep in mind that we use `4 spaces` tabs. please change your editor's settings to that.
-
