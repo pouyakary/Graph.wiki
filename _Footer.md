@@ -1,1 +1,1 @@
-Copyright 2016 by Kary Foundation, Inc. and all Graph app's developers. All rights reserved. 
+![wiki-footer](https://cloud.githubusercontent.com/assets/2157285/16274950/1e65e43c-38bd-11e6-9277-95e2c285613c.jpg)
