@@ -14,7 +14,7 @@ reset( ): void
 
 ### Notebook
 
-#### cls
+#### Clear Screen
 Cleans the notebook screen
 ```TypeScript
 cls( ): void
@@ -97,4 +97,19 @@ disconnect( dot1: number | Dot, dot2: number | Dot ): boolean
 // each other assuming 1 and 2 are connected to each other.
 var dot1 = getdot( 1 )
 disconnect( dot1, 2 )
+```
+
+### Movements
+
+#### Move
+Lets you move a dot to coordinates (x, y)
+```TypeScript
+move( dot: number|Dot, x: number, y: number )
+
+// moving dot 1 to x=50, y=50
+move( 1, 50, 50 )
+
+// moving dot 5 to x=20, y=100
+let a = getdot( 5 )
+move( a, 20, 100 )
 ```
