@@ -82,6 +82,12 @@ getdots( ...ids: Array<number> ): Array<Dot>
 var a: Array<Dot> = getdots( 2, 5, 7 )
 ```
 
+#### Count Dots
+Returns the number of dots
+```TypeScript
+countdots( ): number
+```
+
 ### Connections
 
 #### Connect
@@ -95,6 +101,17 @@ connect( 1, 2, dot3 )
 ```
 <img width="275" alt="screen shot 2016-06-22 at 6 53 27 pm" src="https://cloud.githubusercontent.com/assets/2157285/16270511/cba8c2e8-38ab-11e6-947c-13a20ef1f78f.png">
 
+#### Fan
+Connects an array of dots like a fan
+```TypeScript
+fan( ...dotObjectOrId: Array<Dot|number> )
+
+// this connects 1 to 2, 3 and 4
+let dot3 = getdot( 3 )
+fan( 1, 2, dot3, 4 )
+```
+<img width="275" alt="screen shot 2016-06-22 at 6 53 27 pm" src="https://cloud.githubusercontent.com/assets/2157285/16270511/cba8c2e8-38ab-11e6-947c-13a20ef178f.png">
+
 #### Disconnect
 Disconnects two dots from each other
 ```TypeScript
@@ -104,6 +121,18 @@ disconnect( dot1: number|Dot, dot2: number|Dot ): boolean
 // each other assuming 1 and 2 are connected to each other.
 var dot1 = getdot( 1 )
 disconnect( dot1, 2 )
+```
+
+#### Has Edge
+Checks if two dots are connected to each other
+```TypeScript
+hasEdge( dot1: number|Dot, dot2: number|Dot ): boolean
+
+// returns true
+newdots ( 2 )
+connect ( 1, 2 )
+var dot1 = getdot( 1 )
+hasEdge ( dot1, 2 )
 ```
 
 ### Movements
@@ -120,3 +149,88 @@ move( 1, 50, 50 )
 let a = getdot( 5 )
 move( a, 20, 100 )
 ```
+
+#### Move To X
+Moves a dot to the given x coordinate
+```TypeScript
+movex( dot: number|Dot, x: number )
+```
+
+#### Move To Y
+Moves a dot to the given y coordinate
+```TypeScript
+movex( dot: number|Dot, y: number )
+```
+
+#### Move By X
+Moves a dot by the given x coordinate
+```TypeScript
+movebx( dot: number|Dot, x: number )
+```
+
+#### Move By Y
+Moves a dot by the given y coordinate
+```TypeScript
+movex( dot: number|Dot, y: number )
+```
+
+
+## Math
+
+### Matrices
+
+#### Matrix
+Returns the adjacency matrix of the graph
+```TypeScript
+matrix( ): number[][]
+```
+
+#### Graph From Matrix
+Creates the graph represented by an adjacency matrix
+```TypeScript
+graphfrommatrix( matrix: number[][] )
+```
+
+### Properties
+
+#### Order
+Returns the order of the graph
+```TypeScript
+order( ): number
+```
+
+#### Size
+Returns the size of the graph
+```TypeScript
+size( ): number
+```
+
+#### Degree
+Returns the degree of a vertex
+```TypeScript
+degree( vertex: number|Dot ): number
+```
+
+#### Neighbors
+Checks if two dots are neighbors
+```TypeScript
+neighbors( dot1: number|Dot, dot2: number|Dot ): boolean
+```
+
+#### Get Neighborhood
+Returns the neighborhood of a dot
+```TypeScript
+neighborhood( dot: number|Dot ): Array<Dot>
+```
+
+
+## Rendering
+
+### Sorting
+
+#### Tree
+Rearranges the (tree-based) graph to a tree
+```TypeScript
+sort( )
+```
+<img width="275" alt="screen shot 2016-06-22 at 6 53 27 pm" src="https://cloud.githubusercontent.com/assets/2157285/16270511/cba8c2e8-38ab-11e6-947c-13a20ef78f.png">
