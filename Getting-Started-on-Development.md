@@ -10,7 +10,7 @@ If you want to contribute, but have no idea where to start, you should definitel
 - Our [Board](https://trello.com/b/2uk42xji) on Trello.
 - Our [Issues](https://github.com/karyfoundation/graph/issues) List on GitHub.
 
-## Setting Up The Environment
+## Setting Up the Environment
 Fancy software we use:
 - For Coding:
   - [Node.js](www.nodejs.org)
@@ -29,6 +29,6 @@ which will automatically conform to our spacing settings.
 We prefer to keep the developer team closed hence, if you want to participate, please contact [k@karyfoundation.org](mailto:k@karyfoundation.org) (Pouya Kary) to be added to our Slack chatroom.
 
 ## Coding Style
-Our coding styles follows the **[General Kary Foundation's Coding Style](https://github.com/karyfoundation/comment/wiki)**. Before you start changing any codes, please make sure to be familiar with KFCS. We cannot accept codes that are not following our coding style.
+Our coding style follows the **[General Kary Foundation's Coding Style](https://github.com/karyfoundation/comment/wiki)**. Before you start changing any code, please make sure to be familiar with KFCS. We cannot accept codes that are not following our coding style.
 
 Also keep in mind that we use `4 spaces` tabs. Please change your editor's settings to that.
