@@ -1,4 +1,4 @@
-![min-header](https://cloud.githubusercontent.com/assets/2157285/16268271/f9205b04-38a2-11e6-805b-6d24efba06bc.jpg)
+[![min-header](https://cloud.githubusercontent.com/assets/2157285/16268271/f9205b04-38a2-11e6-805b-6d24efba06bc.jpg)](https://github.com/karyfoundation/graph/wiki)
 
 # Welcome
 
