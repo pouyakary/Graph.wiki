@@ -54,7 +54,7 @@ var a: Array<Dot> = getdots( 2, 5, 7 )
 
 #### Connect
 Connects an array of dots in order
-```
+```TypeScript
 connect( ...dotOrId: Array<Dot|number> )
 
 // this connects 1 to 2 and 2 to 3
@@ -64,7 +64,7 @@ connect( 1, 2, dot3 )
 
 #### Disconnect
 Disconnects two dots from each other.
-```
+```TypeScript
 disconnect( dot1: number | Dot, dot2: number | Dot ): boolean
 
 // you can use both dot id or dot object to disconnect each dot from each other assuming 1 and 2 are connected to each other.
