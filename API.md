@@ -61,6 +61,7 @@ connect( ...dotOrId: Array<Dot|number> )
 let dot3 = getdot( 3 )
 connect( 1, 2, dot3 )
 ```
+<img width="275" alt="screen shot 2016-06-22 at 6 53 27 pm" src="https://cloud.githubusercontent.com/assets/2157285/16270511/cba8c2e8-38ab-11e6-947c-13a20ef1f78f.png">
 
 #### Disconnect
 Disconnects two dots from each other.
