@@ -1,5 +1,12 @@
 ![min-header](https://cloud.githubusercontent.com/assets/2157285/16268271/f9205b04-38a2-11e6-805b-6d24efba06bc.jpg)
 
+# Welcome
+Graph gives you a real-time interactive notebook as well as a plugin system, so that you can program and automate graphs, create special renderings, use graph for scientifical analysis or even use it for hobby and to explore the world of graphs. 
+As Graph runs on JavaScript, you have all the power of JavaScript to write your plugins or writing commands in the notebook.
+
+#### Note
+The core of the Graph works very differently that how it behaves. The API introduced in this article is based on an abstraction layer that normalizes the underlying core to be a natural high level abstraction. All the core tools of the Graph are available under the `KaryGraph` namespace. Using the functionality provided by the core system commands is dangerous and may cause damage however because of the implementation design they are unavoidable. Unless you're contributing to the core we ask you not to use anything within that namespace. API that is provided to you is simple, very dynamic, and safe in error handling and very optimized. By not using the API you will end up having a same functioning API but with different design and functions and it will create compatibility problems across the community. 
+
 # API 
 
 ## Environment
