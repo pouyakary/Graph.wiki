@@ -1,0 +1,62 @@
+![min-header](https://cloud.githubusercontent.com/assets/2157285/16268271/f9205b04-38a2-11e6-805b-6d24efba06bc.jpg)
+
+# API 
+
+## Core API
+
+### Dot
+
+#### New Dot
+This function creates a dot and places it at a random coordinate. 
+```TypeScript
+newdot( ): Dot
+
+// generates a dot at some random coordinates
+var dot = newdot( );
+```
+
+#### New Dots
+This function generates a specified number of dots by iterating over the `newdot( )` function.
+```TypeScript
+newdots( howManyDots: number ): Array<Dots>
+
+// create an array of 5 new dots just added to the screen
+let dots = newdots( 5 );
+```
+
+#### New Dot At
+Creates a dot at the coordinates (x, y)
+```TypeScript
+newdotat( x: number, y: number ): Dot
+
+// you can create a dot like....
+var dot = newdotat( 50, 100 );
+```
+
+#### Get Dot
+This function gets a dot based on it's number id.
+```TypeScript
+getdot( id: number ): Dot
+
+// gets the dot object for dot with id 5
+let dot = getdot( 5 );
+```
+
+#### Get Dots
+Gets an array of dots based on the array of ids 
+```TypeScript
+getdots( ...ids: Array<number> ): Array<Dot>
+
+var a: Array<Dot> = getdots( 2, 5, 7 );
+```
+
+### Connections
+
+#### Connect
+Connects an array of dots in order
+```
+connect( ...dotOrId: Array<Dot|number> )
+
+// this connects 1 to 2 and 2 to 3
+connect( 1, 2, 3 )
+```
