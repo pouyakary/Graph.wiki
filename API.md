@@ -66,7 +66,7 @@ var dot = newdotat( 50, 100 )
 ```
 
 #### Get Dot
-Returns a dot based on its number id.
+Returns a dot based on its number id
 ```TypeScript
 getdot( id: number ): Dot
 
