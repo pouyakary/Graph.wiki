@@ -159,7 +159,7 @@ movex( dot: number|Dot, x: number )
 #### Move To Y
 Moves a dot to the given y coordinate
 ```TypeScript
-movex( dot: number|Dot, y: number )
+movey( dot: number|Dot, y: number )
 ```
 
 #### Move By X
@@ -171,7 +171,7 @@ movebx( dot: number|Dot, x: number )
 #### Move By Y
 Moves a dot by the given y coordinate
 ```TypeScript
-movex( dot: number|Dot, y: number )
+moveby( dot: number|Dot, y: number )
 ```
 
 
@@ -180,13 +180,13 @@ movex( dot: number|Dot, y: number )
 ### Matrices
 
 #### Matrix
-Returns the adjacency matrix of the graph
+Returns the [adjacency matrix](https://en.wikipedia.org/wiki/Adjacency_matrix) of the graph
 ```TypeScript
 matrix( ): number[][]
 ```
 
 #### Graph From Matrix
-Creates the graph represented by an adjacency matrix
+Creates the graph represented by an [adjacency matrix](https://en.wikipedia.org/wiki/Adjacency_matrix)
 ```TypeScript
 graphfrommatrix( matrix: number[][] )
 ```
@@ -194,33 +194,45 @@ graphfrommatrix( matrix: number[][] )
 ### Properties
 
 #### Order
-Returns the order of the graph
+Returns the [order](https://en.wikipedia.org/wiki/Glossary_of_graph_theory#order) of the graph
 ```TypeScript
 order( ): number
 ```
 
 #### Size
-Returns the size of the graph
+Returns the [size](https://en.wikipedia.org/wiki/Glossary_of_graph_theory#size) of the graph
 ```TypeScript
 size( ): number
 ```
 
 #### Degree
-Returns the degree of a vertex
+Returns the [degree](https://en.wikipedia.org/wiki/Degree_(graph_theory)) of a vertex
 ```TypeScript
 degree( vertex: number|Dot ): number
 ```
 
 #### Neighbors
-Checks if two dots are neighbors
+Checks if two dots are [neighbors](https://en.wikipedia.org/wiki/Glossary_of_graph_theory#neighbour)
 ```TypeScript
 neighbors( dot1: number|Dot, dot2: number|Dot ): boolean
 ```
 
 #### Get Neighborhood
-Returns the neighborhood of a dot
+Returns the [neighborhood](https://en.wikipedia.org/wiki/Neighbourhood_(graph_theory)) of a dot
 ```TypeScript
 neighborhood( dot: number|Dot ): Array<Dot>
+```
+
+#### Eulerian Path
+Checks if graph is an [Eulerian Path](https://en.wikipedia.org/wiki/Eulerian_path)
+```TypeScript
+eulerianpath( ): boolean
+```
+
+#### Eulerian Cycle
+Checks if graph is an [Eulerian Cycle](https://en.wikipedia.org/wiki/Glossary_of_graph_theory#Eulerian)
+```TypeScript
+euleriancycle( ): boolean
 ```
 
 
