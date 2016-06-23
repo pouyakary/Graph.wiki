@@ -93,22 +93,22 @@ countdots( ): number
 #### Connect
 Connects an array of dots in order
 ```TypeScript
-connect( ...dotObjectOrId: Array<Dot|number> )
+connect( Array<Dot|number> )
 
 // this connects 1 to 2 and 2 to 3
 let dot3 = getdot( 3 )
-connect( 1, 2, dot3 )
+connect([ 1, 2, dot3 ])
 ```
 <img width="275" alt="screen shot 2016-06-22 at 6 53 27 pm" src="https://cloud.githubusercontent.com/assets/2157285/16270511/cba8c2e8-38ab-11e6-947c-13a20ef1f78f.png">
 
 #### Fan
 Connects an array of dots like a fan
 ```TypeScript
-fan( ...dotObjectOrId: Array<Dot|number> )
+fan( Array<Dot|number> )
 
 // this connects 1 to 2, 3 and 4
 let dot3 = getdot( 3 )
-fan( 1, 2, dot3, 4 )
+fan([ 1, 2, dot3, 4 ])
 ```
 <img width="275" alt="screen shot 2016-06-22 at 6 53 27 pm" src="https://cloud.githubusercontent.com/assets/2157285/16270511/cba8c2e8-38ab-11e6-947c-13a20ef178f.png">
 
