@@ -11,19 +11,11 @@ If you want to contribute, but have no idea where to start, you should definitel
 - Our [Issues](https://github.com/karyfoundation/graph/issues) List on GitHub.
 
 ## Setting Up the Environment
-Fancy software we use:
-- For Coding:
-  - [Node.js](www.nodejs.org)
-  - [Visual Studio Code](code.visualstudio.com)
-  - [Comment IV](github.com/karyfoundation/comment)
-  - [GitHub](https://desktop.github.com)
-- For Communication:
-  - [Slack](https://slack.com)
-- For Design:
-  - [Sketch 3](https://www.sketchapp.com)
-
-Installing the said software is highly recommended. In particular, we encourage you to code with [Visual Studio Code](code.visualstudio.com)
-which will automatically conform to our spacing settings.
+In order to setup your workspace we ask you to install [Visual Studio Code](code.visualstudio.com) with the following extensions:
+- [Comment for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=karyfoundation.comment)
+- [Chrome Debugger](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)
+- [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)
+These are the official toolkit we use so using them would reduce your configurations, however if you don't wanna use the toolkit it's okay. You can use [Comment IV](https://github.com/karyfoundation/comment) for generating comments, however other extensions witch we rely massively on may not be available to you
 
 ## Getting into the team
 We prefer to keep the developer team closed hence, if you want to participate, please contact [k@karyfoundation.org](mailto:k@karyfoundation.org) (Pouya Kary) to be added to our Slack chatroom.
